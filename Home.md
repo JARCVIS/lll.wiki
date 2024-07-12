@@ -1,0 +1,1 @@
+![](https://www.tinkercad.com/things/kYN9HxGrl6M-carrito-loco/edit?returnTo=%2Fthings%2FkYN9HxGrl6M-carrito-loco&sharecode=bi_OQhJyPmFCHzjuViU8TsyDlxSTuDVK1WRd3E-E1Sg)
